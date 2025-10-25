@@ -1,0 +1,39 @@
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+.course{
+    padding: 15px;
+    margin: 10px;
+    background-color: white;
+    box-shadow:  0 0 6px #00000049;
+    border-radius: 10px;
+    margin-bottom: 35px;
+    transition: all 0.2s ease-in;
+    min-width: 70%;
+}
+.course:hover{
+    box-shadow:  0 0 10px #00000080;
+}
+
+
+
+.course-code{
+    font-size: 20pt;
+    color: blue;
+    font-family: Helvetica;
+
+}
+
+.course-title{
+    font-size: 16pt;
+    color: blue;
+    font-family: Arial;
+}
+.Lecturers-name{
+    margin-left: 50px;
+    font-family: Verdana;
+}

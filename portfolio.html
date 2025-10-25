@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>David Elvis — Portfolio</title>
+    <style>
+        :root {
+            --bg: #0f1724;
+            --card: #0b1220;
+            --accent: #06b6d4;
+            --muted: #9aa6b2;
+            --glass: rgba(255, 255, 255, 0.03)
+        }
+
+        * {
+            box-sizing: border-box
+        }
+
+        body {
+            font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+            margin: 0;
+            background: linear-gradient(180deg, #071021 0%, #071827 60%);
+            color: #e6eef3;
+            line-height: 1.5
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 28px
+        }
+
+        header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 14px
+        }
+
+        .avatar {
+            width: 72px;
+            height: 72px;
+            border-radius: 12px;
+            background: linear-gradient(135deg, var(--accent), #7c3aed);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700
+        }
+
+        h1 {
+            font-size: 22px;
+            margin: 0
+        }
+
+        p.lead {
+            color: var(--muted);
+            margin: 6px 0 0
+        }
+
+        nav a {
+            color: var(--muted);
+            text-decoration: none;
+            margin-left: 16px
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 340px;
+            gap: 24px;
+            margin-top: 28px
+        }
+
+        .card {
+            background: var(--card);
+            padding: 18px;
+            border-radius: 12px;
+            box-shadow: 0 6px 18px rgba(2, 6, 23, 0.6)
+        }
+
+        .section-title {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 12px
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px
+        }
+
+        .skill {
+            background: var(--glass);
+            padding: 8px 10px;
+            border-radius: 999px;
+            color: var(--muted);
+            font-size: 13px
+        }
+
+        .project {
+            border-left: 3px solid rgba(255, 255, 255, 0.04);
+            padding: 12px;
+            margin-bottom: 12px
+        }
+
+        .project h4 {
+            margin: 0 0 6px
+        }
+
+        footer {
+            margin-top: 28px;
+            text-align: center;
+            color: var(--muted);
+            font-size: 13px
+        }
+
+        .contact-list {
+            list-style: none;
+            padding: 0;
+            margin: 0
+        }
+
+        .contact-list li {
+            margin-bottom: 8px;
+            color: var(--muted)
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 10px 14px;
+            border-radius: 10px;
+            background: linear-gradient(90deg, var(--accent), #7c3aed);
+            color: #02111a;
+            text-decoration: none;
+            font-weight: 600
+        }
+
+        @media (max-width:880px) {
+            .grid {
+                grid-template-columns: 1fr;
+            }
+
+            .avatar {
+                width: 56px;
+                height: 56px
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <div class="brand">
+                <div class="avatar">DE</div>
+                <div>
+                    <h1>David</h1>
+                    <p class="lead">Computer Engineering student • Graphics designer • Building generative AI &
+                        freelance platforms</p>
+                </div>
+            </div>
+            <nav>
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </header>
+
+        <main class="grid">
+            <section>
+                <div class="card" id="about">
+                    <div class="section-title">
+                        <h3>About me</h3>
+                        <small style="color:var(--muted)">Computer engineering • designer • maker</small>
+                    </div>
+                    <p style="color:var(--muted)">I’m a computer engineering student and graphic designer with
+                        experience building web apps, UI components and early-stage AI prototypes. I organise events
+                        (conferences focused on personal development), run projects that teach young people about
+                        investments, and I’m building an app that connects small business owners with freelancers for
+                        short paid micro-tasks.</p>
+
+                    <div style="margin-top:14px">
+                        <h4 style="margin:0 0 8px">Skills</h4>
+                        <div class="skills">
+                            <span class="skill">HTML</span>
+                            <span class="skill">CSS</span>
+                            <span class="skill">JavaScript</span>
+                            <span class="skill">React / Next.js</span>
+                            <span class="skill">Python</span>
+                            <span class="skill">C / C++</span>
+                            <span class="skill">Figma</span>
+                            <span class="skill">Canva</span>
+                            <span class="skill">Git</span>
+                            <span class="skill">AI / ML Prototyping</span>
+                        </div>
+                    </div>
+
+                    <div style="margin-top:14px">
+                        <h4 style="margin:0 0 8px">What I enjoy building</h4>
+                        <ul style="color:var(--muted);margin:0;padding-left:18px">
+                            <li>Micro-task marketplaces that connect businesses to freelancers</li>
+                            <li>Generative AI tools for branding and creative workflows</li>
+                            <li>Reusable front-end components and authentication flows</li>
+                            <li>Educational programs about personal finance & investing for youth</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="card" id="projects" style="margin-top:18px">
+                    <div class="section-title">
+                        <h3>Selected projects</h3>
+                        <small style="color:var(--muted)">short, practical and reusable</small>
+                    </div>
+
+                    <div class="project">
+                        <h4>Micro-Task App (prototype)</h4>
+                        <p class="muted" style="color:var(--muted);margin:6px 0">An app that connects business owners
+                            offering small paid tasks with freelancers who complete them (follow pages, watch videos,
+                            sign up for apps).</p>
+                        <p style="margin:6px 0"><strong>Tech:</strong> React, Node.js, REST APIs. <strong>Role:</strong>
+                            Product + Front-end</p>
+                    </div>
+
+                    <div class="project">
+                        <h4>Generative Branding Tool (prototype)</h4>
+                        <p style="color:var(--muted);margin:6px 0">Experimented with generative models to auto-create
+                            brand assets, suggestions and templates for small businesses.</p>
+                        <p style="margin:6px 0"><strong>Tech:</strong> Prompt engineering, image generation APIs.
+                            <strong>Role:</strong> Designer + Research</p>
+                    </div>
+
+                    <div class="project">
+                        <h4>SIWES Internship Work — Web Components</h4>
+                        <p style="color:var(--muted);margin:6px 0">Built reusable navbar, authentication pages (login,
+                            signup, forgot password) and wallet page skeletons that other team members used to integrate
+                            features.</p>
+                        <p style="margin:6px 0"><strong>Tech:</strong> HTML, CSS, JavaScript, Git.</p>
+                    </div>
+
+                    <div class="project">
+                        <h4>Investment Education Initiative</h4>
+                        <p style="color:var(--muted);margin:6px 0">Organised workshops and created beginner-friendly
+                            materials to teach young people about investing fundamentals and planning.</p>
+                    </div>
+                </div>
+            </section>
+
+            <aside>
+                <div class="card">
+                    <div class="section-title">
+                        <h3>Contact</h3><small style="color:var(--muted)">Let’s work together</small>
+                    </div>
+                    <ul class="contact-list">
+                        <li>Email: <a href="mailto:youremail@example.com"
+                                style="color:var(--accent);text-decoration:none">youremail@example.com</a> (replace with
+                            your address)</li>
+                        <li>Location: Lagos, Nigeria</li>
+                        <li>Available: Internships, freelance & project collaborations</li>
+                    </ul>
+                    <div style="margin-top:12px"><a class="btn" href="#">Download resume (placeholder)</a></div>
+                </div>
+
+                <div class="card" style="margin-top:18px">
+                    <div class="section-title">
+                        <h3>Quick links</h3>
+                    </div>
+                    <p style="margin:8px 0;color:var(--muted)">Use these links to share or expand the portfolio.</p>
+                    <p style="margin:8px 0"><strong>GitHub:</strong> <span
+                            style="color:var(--muted)">/your-github</span></p>
+                    <p style="margin:8px 0"><strong>Dribbble / Behance:</strong> <span
+                            style="color:var(--muted)">/your-designs</span></p>
+                </div>
+
+                <div class="card" style="margin-top:18px">
+                    <h4 style="margin:0 0 8px">Availability</h4>
+                </div>
+            </aside>
+        </main>
+
+        <footer>
+            <div>Made with ☕ • Built by David Elvis — feel free to edit this file to personalize further.</div>
+        </footer>
+    </div>
+</body>
+
+</html>
